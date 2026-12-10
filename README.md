@@ -137,6 +137,7 @@ Maintained by Anthropic or the MCP organization.
 - [calendar-mcp](https://github.com/Zawad99/Google-Calendar-MCP-Server) — Google Calendar.
 - [apple-notes-mcp](https://github.com/sirmews/apple-notes-mcp) — Apple Notes (macOS).
 - [readwise-mcp](https://github.com/IAmStoxe/readwise-mcp) — Highlights and reading list.
+- [ultra](https://github.com/ultramcp/ultra-plugins) — Searches and updates a team's Ultra knowledge, skills and work cards.
 
 ---
 
